@@ -45,13 +45,12 @@
     Calls `Menu::Menu(oledMenu, id, name, nPage, drawFunction, nullptr)`
 
 -   ```c++
-    Menu::Menu(OledMenu *oledMenu, int id, char *name, int nPage, void(*drawFunction)(Menu *m), void(*handleClick)(Menu *m, int btnMillis))`
+    Menu::Menu(OledMenu *oledMenu, int id, char *name, int nPage, void(*drawFunction)(Menu *m), void(*handleClick)(Menu *m, int btnMillis))
     ```
 
 
     Parameters:
-    - `OledMenu *oledMenu`: pointer to the `OledMenu` instance this menu wil be part of
+    - `OledMenu *oledMenu`: pointer to the `OledMenu` instance this menu will be part of
+    - `TODO`
 
     Initializes the `Menu` object, by setting the necessary class members according to the parameters provided.
-
-    `TODO` move this to the `void OledMenu::addMenu(Menu *m)` method
